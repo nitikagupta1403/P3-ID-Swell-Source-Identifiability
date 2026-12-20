@@ -1,0 +1,18 @@
+{
+ "E10_2c2E_pilotv2_fits.csv": "6e3a2af42a1b5aa132c5d130e8f2fd06e6191c9e8f01ef30b71d9728e79a55a9",
+ "E10_2c2E_pilotv2_nuisance.csv": "24a06a368a0f082ba0568a695ed1a8d6e9fa3f9a8041b3af7ebf31c30c2924a4",
+ "E10_2c2E_pilotv2_coverage.csv": "1d0ceccc756c882b7aea01771f8363b0276f5d23bfed4078aeb48c6df02f36a5",
+ "E10_2c2E_pilotv2_manifest.json": "e8833c850858d951ec743c8c8a6aa7f57973d6820965d2dbce8d27682fb6107d",
+ "E10_2c2E_pilotv2_timing.txt": "1bf2faecdd033892f8f0ed50c554b4964dd39c2d327076f17f95847a9ab28b19",
+ "E10_2c2E_pilot_fits.csv (v1 original)": "d31c2fdabcdd4d33a1cd0e213e75407d7bfcd7543f6276d99ba9fc78efd3d531",
+ "E10_2c2E_pilot_nuisance.csv (v1 original)": "566bfca48f608520638a077c64aaff2ff3d10a2ffc70450b3027c04476f59bac",
+ "E10_2c2E_pilot_coverage.csv (v1 original)": "e8d2aa654cd7f4b1051bb088ccf1c3410d39080104c8362c669cb7f9f5978e8a",
+ "E10_2c2E_v2_verification.csv": "2cb14bdfc3bb14a3c24e36088ce081438ae4770786916d2a17cb8e03394533b2",
+ "E10_2c2E_pilot40_v2_fits.csv (provenance-corrected)": "57f7781ef7d32c2035629544a73e35138288e83afbc488d427c32cc199d0b171",
+ "E10_2c2E_pilot40_summary.csv": "2887cd6a681aa4c47df2e6b9a687fb764159edfb45c1cbe088129f4cd655f169",
+ "E10_2c2E_pilot40_paired.csv": "248d071b271677ef6bfa67af9c9897d0c4ff264341113f768268107d1a64dcb6",
+ "E10_2c2E_core.py": "6061e50053c755d35a5b68907fa00095f3d0f5c9f6705fc1f461d78cd00cf03c",
+ "E10_2c2E_core_v2.py": "a5e1ac01974dafc279db3348fca801f832e9956d5b42277e42410a787ec41567",
+ "E10_2c2E_run_pilot_v2.py": "fcb13d3422eb00d2c05a38ec411246d1630cd45a2436d77ccdca069067ff3f98",
+ "E10_2c2E_assemble_pilot40_v2.py": "2e3d806a219b2270b8d5a519e36c6af4075e37462e4039fcaa9ce54eab388723"
+}

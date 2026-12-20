@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "point_fit_distance_km_max_diff": 6.366462912410498e-12,
+    "point_fit_bearing_deg_max_diff": 0.0,
+    "point_fit_latitude_max_diff": 2.842170943040401e-14,
+    "point_fit_longitude_e_max_diff": 5.684341886080802e-14,
+    "point_release_max_diff_seconds": 2e-09,
+    "domain_covered_rows_including_point": 144670,
+    "wind_offset_max_diff_h": 2.220446049250313e-16,
+    "raw_u10_max_diff": 3.552713678800501e-15,
+    "raw_v10_max_diff": 3.552713678800501e-15,
+    "raw_ice_max_diff": 0.0,
+    "raw_projected_wind_max_diff": 7.105427357601002e-15,
+    "paired_wind_max_diff": 1.4210854715202004e-14,
+    "mean6_max_diff": 7.815970093361102e-14,
+    "mean12_max_diff": 5.861977570020827e-14,
+    "mean24_max_diff": 2.4868995751603507e-14,
+    "geometry_A_at_A_max_diff": 1.2434497875801753e-14,
+    "geometry_D_at_D_max_diff": 7.549516567451064e-15,
+    "geometry_D_at_A_time_max_diff": 1.0658141036401503e-14,
+    "geometry_A_at_D_time_max_diff": 1.509903313490213e-14,
+    "geometry_spatial_max_diff": 1.0658141036401503e-14,
+    "geometry_temporal_max_diff": 1.4210854715202004e-14,
+    "geometry_closure_max_diff": 7.105427357601002e-15,
+    "summary_rows_verified": 40
+  },
+  "sha256": {
+    "E7_4b2_directional_diagnostics.csv": "1d3da8285292adc7df16357cc08910581d129fe0bfcb2b7a407c63a712c8014b",
+    "E7_4c4e1_matched.csv.gz": "c4dc051f5b9b49a97a6696ebdd30edfa27d5517a6cafff1d2c7ffebcc1da88ed",
+    "E7_4c4e3_samples.csv.gz": "f179cd51a256e977119961eb956173fe6d2a0647ebf55d3cfdb90da508cbd36c",
+    "E7_4c4e3_summary.csv": "d474a5f2f0e1a10555db9b9e77c8ec5a6d6d85376bcd93fdf0c1dbe3286053c0",
+    "E7_4c4e4_geometry.csv.gz": "1d33dc4d2731f8c1540e879fc91a1c80e97b8c18af58fee5a78d4087b1ecd266",
+    "ERA5_Pacific_20150422_20150505.nc": "c2be09490971752ad4a426dfb4fd45375861067f383648edb3c2db2c0619a77e"
+  }
+}

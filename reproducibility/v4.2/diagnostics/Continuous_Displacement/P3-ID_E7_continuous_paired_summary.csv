@@ -1,0 +1,4 @@
+arm,n,geographic_worsened,geographic_improved,geographic_unchanged,median_paired_geographic_increase_km,absolute_time_worsened,absolute_time_improved,absolute_time_unchanged,median_paired_absolute_time_increase_h,D_earlier_than_reference
+all,105,93,12,0,1460.206993859988,93,12,0,35.02787820156914,105
+control,53,46,7,0,1460.206993859988,46,7,0,34.19300230006631,53
+joint,52,47,5,0,1463.103081952485,47,5,0,35.86397631049772,52

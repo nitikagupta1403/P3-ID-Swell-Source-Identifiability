@@ -1,0 +1,33 @@
+{
+ "impl_version": "v2",
+ "geometry": 180,
+ "reps": [
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "original_sha256_before": {
+  "E10_2c2E_pilot_fits.csv": "d31c2fdabcdd4d33a1cd0e213e75407d7bfcd7543f6276d99ba9fc78efd3d531",
+  "E10_2c2E_pilot_nuisance.csv": "566bfca48f608520638a077c64aaff2ff3d10a2ffc70450b3027c04476f59bac",
+  "E10_2c2E_pilot_coverage.csv": "e8d2aa654cd7f4b1051bb088ccf1c3410d39080104c8362c669cb7f9f5978e8a"
+ },
+ "original_sha256_after": {
+  "E10_2c2E_pilot_fits.csv": "d31c2fdabcdd4d33a1cd0e213e75407d7bfcd7543f6276d99ba9fc78efd3d531",
+  "E10_2c2E_pilot_nuisance.csv": "566bfca48f608520638a077c64aaff2ff3d10a2ffc70450b3027c04476f59bac",
+  "E10_2c2E_pilot_coverage.csv": "e8d2aa654cd7f4b1051bb088ccf1c3410d39080104c8362c669cb7f9f5978e8a"
+ },
+ "m1_budget": 100,
+ "m1_fallback": 400
+}

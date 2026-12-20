@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "max_distance_mismatch_km": 2.2737367544323206e-12,
+    "max_r2_mismatch": 5.551115123125783e-16
+  },
+  "sha256": {
+    "E7_2g_factorial_results.csv": "b7f9f25219ce4f1f84aff367cc56f66b37845862ef050e8edd83aa0838b6a39c",
+    "factorial_records.csv": "4ec4ac31d850babc9185cf8f951b49d0532216a3df74effdc25089f72761965b",
+    "E2B_buoy_observations.npz": "9a62493549108f4c779e8963a78ea603837448666f1451e7e39365821205041f",
+    "E2B_prescribed_source.npz": "dc37c542aaedc03f8751874facd676bbc243d3e9e67d3d7fbe29bcde3cd27c19"
+  }
+}

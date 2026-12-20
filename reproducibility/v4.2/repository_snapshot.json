@@ -1,0 +1,181 @@
+{
+  "tree_sha": "68bf758af11f53ebfef8eda3db72a438655fe865",
+  "truncated": false,
+  "files": [
+    {
+      "path": "README.md",
+      "size": 71,
+      "git_blob_sha": "ba7b4d1a8805e44779cb979ee66b216b0ba93537"
+    },
+    {
+      "path": "figures/.gitkeep",
+      "size": 1,
+      "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "figures/Atmospheric_Circulation_v01.pdf",
+      "size": 1592532,
+      "git_blob_sha": "35fb48df9f68ab6764902e3cab9a8cbd1f828bc7"
+    },
+    {
+      "path": "figures/Atmospheric_Circulation_v01.png",
+      "size": 3537567,
+      "git_blob_sha": "ae80fae8fbe1417efcd4004478236bac71479f2b"
+    },
+    {
+      "path": "figures/Atmospheric_Integrated_v01.pdf",
+      "size": 1602655,
+      "git_blob_sha": "4c9a6164b1fa074b2cb11d0301ad9d10dcb327f8"
+    },
+    {
+      "path": "figures/Atmospheric_Integrated_v01.png",
+      "size": 3855456,
+      "git_blob_sha": "dc3db8aea383217f81aa98dfaac9989a58538c8a"
+    },
+    {
+      "path": "figures/Atmospheric_Integrated_v02.pdf",
+      "size": 1601562,
+      "git_blob_sha": "6462c59fbb6ae713f5d0e6fba82eef4fe5418b2b"
+    },
+    {
+      "path": "figures/Atmospheric_Integrated_v02.png",
+      "size": 3781733,
+      "git_blob_sha": "0986dcc2549ef686b6857d48bc21fe0ad243e94f"
+    },
+    {
+      "path": "figures/Atmospheric_Interpretation_Sensitivity.pdf",
+      "size": 32700,
+      "git_blob_sha": "ea2efe607a295ed0d2ea58d0e0b81b625d1f3771"
+    },
+    {
+      "path": "figures/Atmospheric_Interpretation_Sensitivity.png",
+      "size": 745832,
+      "git_blob_sha": "962aa07ebbe2fd5d4881bd99afbbbac3f2f6dcbc"
+    },
+    {
+      "path": "figures/Atmospheric_Interpretation_Sensitivity.svg",
+      "size": 45103,
+      "git_blob_sha": "819d7f76bb4cbd3e7f9d51a030dd83f26f08bd7f"
+    },
+    {
+      "path": "figures/Fit_vs_Physical_Error.pdf",
+      "size": 38004,
+      "git_blob_sha": "4c8d943f53ace7df85be2930f7841f68f8968030"
+    },
+    {
+      "path": "figures/Fit_vs_Physical_Error.png",
+      "size": 932042,
+      "git_blob_sha": "2ebcae6f997a93fa970b4158181de9c63aa6c393"
+    },
+    {
+      "path": "figures/Fit_vs_Physical_Error.svg",
+      "size": 146971,
+      "git_blob_sha": "fd9ae2ce27b19db1ceb637c52c08a1cb6ab3787f"
+    },
+    {
+      "path": "figures/Geographical_Aggregation_and_Occurrence.pdf",
+      "size": 32530,
+      "git_blob_sha": "406501ea29beef2a452aed36a4cad61d12b88c52"
+    },
+    {
+      "path": "figures/Geographical_Aggregation_and_Occurrence.png",
+      "size": 927696,
+      "git_blob_sha": "e06994529cb1abc210352bbbe4da0ca962fe2793"
+    },
+    {
+      "path": "figures/Geographical_Aggregation_and_Occurrence.svg",
+      "size": 116440,
+      "git_blob_sha": "1cc69432da5793d5df5346286a87cce6fd4e61af"
+    },
+    {
+      "path": "figures/Geographical_Occurrence_Changes.pdf",
+      "size": 163377,
+      "git_blob_sha": "13b3861f992a3d6022356c5ee2c87425e884f84e"
+    },
+    {
+      "path": "figures/Geographical_Occurrence_Changes.png",
+      "size": 1430662,
+      "git_blob_sha": "1b77918dcb8ad7285559c983258844b59efb78bb"
+    },
+    {
+      "path": "figures/Geographical_Occurrence_Changes.svg",
+      "size": 434224,
+      "git_blob_sha": "443aa5afc697d5ecf636ffc03077595024b97899"
+    },
+    {
+      "path": "figures/Geographical_Reconstruction_Error.pdf",
+      "size": 292765,
+      "git_blob_sha": "3c0ef43b7b1b8bbae60472ac479487b67694cd0e"
+    },
+    {
+      "path": "figures/Geographical_Reconstruction_Error.png",
+      "size": 2090086,
+      "git_blob_sha": "a4a4d7f11730add0d6661db885cb0074b9f7e09e"
+    },
+    {
+      "path": "figures/Geographical_Reconstruction_Error.svg",
+      "size": 816299,
+      "git_blob_sha": "a296665cedf39f36b516d3c1ad668873f85486ee"
+    },
+    {
+      "path": "figures/Pacific_Reconstruction_v01.pdf",
+      "size": 141103,
+      "git_blob_sha": "a54205f40351e2b0ac12b120bc2df73486dcff75"
+    },
+    {
+      "path": "figures/Pacific_Reconstruction_v01.png",
+      "size": 1789958,
+      "git_blob_sha": "bdd1e9b0ba0b2ef971db8bc1b4ef3ed96585f06d"
+    },
+    {
+      "path": "figures/Wind_Projection_v01.pdf",
+      "size": 26308,
+      "git_blob_sha": "623e3ced20fbac55cc9c56cd0fe94f7b09cf66f9"
+    },
+    {
+      "path": "figures/Wind_Projection_v01.png",
+      "size": 706682,
+      "git_blob_sha": "0416f51b3a417c7bf07fa4eca54c409449389f37"
+    },
+    {
+      "path": "manuscript/P3-ID_01_Introduction_Frozen.md",
+      "size": 2922,
+      "git_blob_sha": "25b83f940e22b2da2ae3747c59d27a256472c72d"
+    },
+    {
+      "path": "manuscript/P3-ID_02_Physical_Framework_Frozen.md",
+      "size": 4157,
+      "git_blob_sha": "0ed0ffa7a86f9217d407f70394a7f9cc50747b13"
+    },
+    {
+      "path": "manuscript/P3-ID_03_Data_and_Methods_Frozen.md",
+      "size": 31863,
+      "git_blob_sha": "05147a9a4f8d0e4bbc60e629e2410ea859b0bdff"
+    },
+    {
+      "path": "manuscript/P3-ID_04_Results_Frozen.md",
+      "size": 13038,
+      "git_blob_sha": "2f1ba4cb7b48c3d2c28e3ba4d4d71b4f07aede14"
+    },
+    {
+      "path": "manuscript/P3-ID_05_Discussion_Frozen.md",
+      "size": 12148,
+      "git_blob_sha": "63046e3523b44b7a77bdbaf613c80e771371b6a7"
+    },
+    {
+      "path": "manuscript/P3-ID_05_Discussion_Revised.md",
+      "size": 14259,
+      "git_blob_sha": "a0816967dde3662b6c6b519a2e97dbda07388d57"
+    },
+    {
+      "path": "manuscript/P3-ID_06_Conclusions_Frozen.md",
+      "size": 2213,
+      "git_blob_sha": "6a1fd7ffca25217cfa55a93b9bcaeb9b2cffe22b"
+    },
+    {
+      "path": "manuscript/P3-ID_06_Conclusions_Revised.md",
+      "size": 3113,
+      "git_blob_sha": "6172b81b62da4242d914f86fd90338f69f2bc2b1"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "verified": {
+    "occupancy_metrics_rows": 80,
+    "source_membership_rows": 6556,
+    "regional_difference_rows": 6504,
+    "change_metrics_rows": 40,
+    "thinning_metrics_rows": 80,
+    "thinning_map_rows": 6768
+  },
+  "removed_sources": [
+    "S001",
+    "S004",
+    "S009",
+    "S015",
+    "S019",
+    "S023",
+    "S026",
+    "S029"
+  ],
+  "sha256": {
+    "factorial_records.csv": "4ec4ac31d850babc9185cf8f951b49d0532216a3df74effdc25089f72761965b",
+    "E7_3a_source_manifest.csv": "8d89003d9f8bece5e3c01d274d5e11c9787c69e4e7200ca45a9297cda35a0f31",
+    "E7_3a5_results.zip": "fc7411e42bac999063d966463b04791560cb6019b10fe091f58639e591c8f360",
+    "E7_3b1_change_metrics.csv": "6a2d1a4523a8eac871b43baf60c63becb51554fb9f507b876f3838f30272a6ab",
+    "E7_3b2_metrics.csv": "fd4981ca706693ccae93393ba1c6e467528ee1a989cfbc354635eef8c699c5c2",
+    "E7_3b2_maps.csv": "863f9b3243aef8c72045d20c581cf7ca717e3d4e87e5b149fe58adbb2f8e6c24"
+  }
+}

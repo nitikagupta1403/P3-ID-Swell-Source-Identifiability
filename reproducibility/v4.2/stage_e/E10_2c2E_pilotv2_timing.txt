@@ -1,0 +1,29 @@
+impl v2; realisations run this session: 15; mean 165.4 s per realisation; total 2483 s
+                            mean    max
+scenario    method                     
+E0-extended M1-A-naive      0.19   0.24
+            M1-A-screened   0.00   0.00
+            M1-C-naive     12.94  38.61
+            M1-C-screened   0.00   0.00
+            M2             11.87  14.07
+E0-original M1-A-naive      0.17   0.19
+            M1-A-screened   0.00   0.00
+            M1-C-naive     12.82  39.02
+            M1-C-screened   0.00   0.00
+            M2             13.90  25.43
+E1          M1-A-naive      0.19   0.23
+            M1-A-screened   0.00   0.00
+            M1-C-naive     13.00  39.31
+            M1-C-screened   0.00   0.00
+            M2             12.37  16.24
+E2r         M1-A-naive      0.14   0.21
+            M1-A-screened   0.05   0.19
+            M1-C-naive     10.31  22.20
+            M1-C-screened   3.86  16.25
+            M2             14.20  16.55
+E3          M1-A-naive      0.14   0.28
+            M1-A-screened   0.08   0.21
+            M1-C-naive     29.81  44.08
+            M1-C-screened  17.67  40.36
+            M2             11.71  14.77
+M1 fits: 300; fallbacks to 400: 0; reused screened fits: 120

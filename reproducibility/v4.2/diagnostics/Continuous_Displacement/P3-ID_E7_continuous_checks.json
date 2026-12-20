@@ -1,0 +1,9 @@
+{
+  "input_file": "factorial_records.csv",
+  "sha256": "4ec4ac31d850babc9185cf8f951b49d0532216a3df74effdc25089f72761965b",
+  "earth_radius_km": 6371.0,
+  "accepted_config_records": 573,
+  "common_keys": 105,
+  "geo_max_difference_km": 6.366462912410498e-12,
+  "time_max_difference_h": 9.094947017729282e-13
+}
